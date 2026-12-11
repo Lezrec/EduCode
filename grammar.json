@@ -1,0 +1,50 @@
+{
+  "version": 2,
+  "description": "The EduCode grammar table. Edit this file to change the language - no Python code changes required.",
+
+  "keywords": {
+    "declare": ["variable"],
+    "print": ["print"],
+    "if": ["if"],
+    "then": ["then"],
+    "do": ["do"],
+    "else": ["else"],
+    "loop": ["loop"]
+  },
+
+  "comparisons": {
+    "equals": "==",
+    "is not": "!=",
+    "greater than": ">",
+    "less than": "<",
+    "at least": ">=",
+    "at most": "<="
+  },
+
+  "operators": {
+    "+": {"precedence": 1, "associativity": "left"},
+    "-": {"precedence": 1, "associativity": "left"},
+    "*": {"precedence": 2, "associativity": "left"},
+    "/": {"precedence": 2, "associativity": "left"},
+    "%": {"precedence": 2, "associativity": "left"},
+    "^": {"precedence": 3, "associativity": "right"}
+  },
+
+  "builtins": {
+    "square": {"description": "squares the variable's value", "kind": "power", "argument": 2},
+    "cube": {"description": "cubes the variable's value", "kind": "power", "argument": 3},
+    "ln": {"description": "takes the natural logarithm of the variable", "kind": "log"},
+    "log": {"description": "takes the base-10 logarithm of the variable", "kind": "log", "base": 10},
+    "sqrt": {"description": "takes the square root of the variable", "kind": "sqrt"},
+    "abs": {"description": "takes the absolute value of the variable", "kind": "abs"}
+  },
+
+  "constants": {
+    "e": 2.718281828459045,
+    "pi": 3.141592653589793
+  },
+
+  "string_delimiter": "\"",
+  "block_delimiter": ":",
+  "line_comment": "#"
+}
