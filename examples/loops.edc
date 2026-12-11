@@ -1,0 +1,18 @@
+# Repeat a block a fixed number of times.
+# EduCode does not use indentation - blocks are opened and closed
+# with ':' delimiters instead.
+
+variable countdown = 5
+loop 4 :
+    countdown = countdown - 1
+    print countdown
+:
+
+# Variables declared inside a loop only live for one iteration,
+# so this prints 0, 1, 2 twice (once per outer loop pass).
+variable passes = 2
+loop 2 :
+    variable step = 0
+    step = step + 1
+    print step
+:

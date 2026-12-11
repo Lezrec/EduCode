@@ -1,0 +1,28 @@
+# Numbers, arithmetic and built-in functions.
+
+variable n = 2
+print n            # 2
+square n           # n is now 4
+print n            # 4
+cube n             # n is now 64
+print n            # 64
+
+# Operator precedence: multiplication happens before addition,
+# so this prints 14, not 20.
+print 2 + 3 * 4
+
+# Parentheses group expressions:
+print (2 + 3) * 4
+
+# Constants from the grammar table:
+variable area = pi * 3 * 3
+print area
+
+# Built-ins that need care with their inputs:
+variable root = 16
+sqrt root
+print root         # 4
+
+variable small = -2
+abs small
+print small        # 2

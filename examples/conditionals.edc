@@ -1,0 +1,17 @@
+# Decide what to print based on a score.
+# Comparison phrases come from the grammar table: equals, is not,
+# greater than, less than, at least, at most.
+
+variable score = 85
+
+if score at least 80 then do :
+    print "Good job!"
+:
+else :
+    print "Keep practising."
+:
+
+variable answer = "yes"
+if answer equals "no" then do :
+    print "That was not expected."
+:

@@ -1,0 +1,8 @@
+# The classic first program, EduCode style.
+# Comments start with '#' and run to the end of the line.
+
+variable name = "World"
+print "Hello" + ", " + name + "!"
+
+# Strings can also be printed on their own:
+print name
